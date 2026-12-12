@@ -1,0 +1,21 @@
+**sentex**
+A minimal plaintext presentation program with LaTeX mathematics support.
+
+Inline mathematics
+The *Levi-Civita connection* $\nabla$ is unique on $TM$ that satisfies
+1. $\nabla g=0$;
+2. $\nabla_X Y - \nabla_Y X = [X,Y]$.
+
+A displayed equation
+$$
+\begin{aligned}
+\mathrm{d}\omega &= 0,\\
+\mathrm{d}\psi &= 0.
+\end{aligned}
+$$
+
+Images
+@figure.png
+
+A final slide
+Use the arrow keys or space bar to navigate.
