@@ -25,16 +25,11 @@ is not required.
   `amsmath`, `amssymb`, and `mathtools`.
 - `dvipng`, to convert the generated DVI files into PNG images.
 
-The compiler, headers, `make`, and X11/libpng development packages are needed
-only to build. `latex`, `dvipng`, an X11 display, and X11 fonts are needed at
-runtime.
-
 ## Installation
 
 ### Debian / Ubuntu
 
 ```sh
-sudo apt update
 sudo apt install build-essential libx11-dev libpng-dev \
     texlive-latex-base texlive-latex-recommended dvipng xfonts-base
 ```
